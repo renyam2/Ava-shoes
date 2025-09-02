@@ -1,0 +1,12 @@
+{
+    "name": "ava-shoes/content",
+    "require": {
+        "paypal/paypal-checkout-sdk": "^1.0",
+        "fpdf/fpdf": "^1.86"
+    },
+    "autoload": {
+        "psr-4": {
+            "PayPalCheckoutSdk\\": "vendor/paypal/paypal-checkout-sdk/src/"
+        }
+    }
+}

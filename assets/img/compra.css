@@ -1,0 +1,116 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(227, 222, 222, 0.226);
+}
+
+/* CSS para el header con botones de Inicio y Registro */
+header .header-container {
+    display: flex;
+    justify-content: space-between; /* Distribuye los elementos uniformemente */
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #282828;
+  }
+  
+  /* Estilos para el logo y el nombre de la tienda */
+  .logo-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo-container .logo {
+    width: 125px; /* Ajusta el tamaño según sea necesario */
+    height: auto;
+    margin-right: 10px;
+  }
+  
+  .store-name {
+    color: #fff;
+    font-size: 1.5em; /* Ajusta el tamaño del texto según sea necesario */
+  }
+  
+  /* Estilos para la barra de búsqueda */
+  .search-container {
+    display: flex;
+  }
+  
+  .search-input {
+    padding: 5px;
+    font-size: 1em;
+  }
+  
+  .search-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* Estilos para los botones e íconos de navegación */
+  .nav-icons {
+    display: flex;
+  }
+  
+  .nav-icons .nav-button {
+    background-color: #bf4d30; /* Color de fondo de los botones */
+    color: #fff; /* Color del texto */
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .nav-icons .nav-button:hover {
+    background-color: #a53d1a; /* Color al pasar el mouse */
+  }
+  
+  .nav-icons .nav-icon {
+    width: 30px; /* Tamaño de los íconos */
+    height: auto;
+    margin-left: 20px; /* Espacio entre los íconos */
+}
+
+
+
+/* CSS para el footer con secciones en línea */
+footer {
+    background-color: #282828;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+  
+.footer-container {
+    display: flex;
+    flex-direction: column;
+}
+  
+.footer-titles, .footer-images {
+    display: flex;
+    justify-content: space-around;
+}
+  
+.footer-section p {
+    color: #bf4d30;
+    text-decoration: none;
+}
+  
+.footer-icon {
+    width: 30px;
+    height: auto;
+    margin: 0 5px; /* Espacio entre los íconos */
+}
+
+/* Aumenta el espacio entre las secciones del footer */
+.footer-titles .footer-section,
+.footer-images .footer-section {
+  margin-right: 450px; /* Aumenta el margen derecho */
+}
+
+/* Asegúrate de que el último elemento no tenga margen derecho */
+.footer-titles .footer-section:last-child,
+.footer-images .footer-section:last-child {
+  margin-right: 0;
+}

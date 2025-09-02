@@ -1,0 +1,21 @@
+{
+    "name": "ava-shoes/content",
+    "description": "pagina",
+    "type": "001",
+    "require": {
+        "php": "^8.2",
+        "setasign/fpdf": "^1.8"
+    },
+    "license": "001",
+    "autoload": {
+        "psr-4": {
+            "AvaShoes\\Content\\": "contend/"
+        }
+    },
+    "authors": [
+        {
+            "name": "elian"
+        }
+    ],
+    "minimum-stability": "beta"
+}
